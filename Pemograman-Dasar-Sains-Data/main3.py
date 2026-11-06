@@ -11,7 +11,7 @@ sns.set(style="whitegrid")
 # 1. READ DATASET DARI DRIVE D
 # ==========================================
 # Lokasi file dataset di Drive D folder Dataset
-file_path = r"E:\Dataset\cybersecurity_linear_regression_dataset.csv"
+file_path = r"D:\==Data Mahasiswa==\10125288\Data-Set\cybersecurity_linear_regression_dataset-1.csv"
 
 if os.path.exists(file_path):
     df = pd.read_csv(file_path)
